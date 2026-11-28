@@ -1,0 +1,339 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renda Extra em Casa: O Passo a Passo Completo para Começar Hoje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
+  <!-- Barra superior de navegação responsiva -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#topo" class="font-bold text-slate-900 text-sm sm:text-base tracking-tight flex items-center gap-2">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-brand-700" aria-hidden="true"></span>
+        <span>Renda Extra em Casa</span>
+      </a>
+
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#como-funciona" class="hover:text-brand-700 transition-colors">Como Funciona</a>
+        <a href="#passo-a-passo" class="hover:text-brand-700 transition-colors">Passo a Passo</a>
+        <a href="#cronograma-7-dias" class="hover:text-brand-700 transition-colors">7 Dias</a>
+        <a href="#faq" class="hover:text-brand-700 transition-colors">Dúvidas</a>
+      </nav>
+
+      <a
+        href="https://pay.kiwify.com.br/sUqnazH?afid=rHrZuhja"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center rounded-lg bg-brand-700 hover:bg-brand-800 active:bg-brand-900 text-white font-semibold text-xs sm:text-sm px-3.5 py-2 sm:px-4 sm:py-2.5 shadow-sm transition-colors whitespace-nowrap"
+      >
+        Acessar Curso
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- 1) HERO SECTION -->
+    <section class="bg-white border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 rounded-full bg-brand-50 border border-brand-200 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-brand-800">
+              <span>Guia Prático • Treinamento na Plataforma Kiwify</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">
+              Renda Extra em Casa: O Passo a Passo Completo para Começar Hoje
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+              Aprenda a estruturar uma rotina digital simples e replicável usando apenas o celular ou computador, conectando ofertas digitais validados a pessoas interessadas sem precisar de estoque, ponto comercial ou grande investimento inicial.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a
+                href="https://pay.kiwify.com.br/sUqnazH?afid=rHrZuhja"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-xl bg-brand-700 hover:bg-brand-800 active:bg-brand-900 text-white font-bold text-base px-6 py-4 shadow-md transition-all text-center"
+              >
+                Quero Acessar o Curso Agora
+              </a>
+              <a
+                href="#cronograma-7-dias"
+                class="inline-flex items-center justify-center rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-base px-6 py-4 transition-colors text-center"
+              >
+                Ver Plano de 7 Dias
+              </a>
+            </div>
+
+            <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand-700 shrink-0" aria-hidden="true"></span>
+                <span>Sem necessidade de aparecer</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand-700 shrink-0" aria-hidden="true"></span>
+                <span>Aplicável em 1 a 2h por dia</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand-700 shrink-0" aria-hidden="true"></span>
+                <span>Acesso imediato via Kiwify</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-5">
+            <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="https://lh3.googleusercontent.com/gg-dl/AHiVA1mIR0YtadkJMKwQLWlukOchsEKPlQ8IWWSA-8idrh01k8Wq0byVcPcYbFYCYm3mytwIn67DEzs5I3rEELNxLW7-lTKZA1JS2nGlI7cT9GoJuqziyWrX__-3WB6VnSfxRl3ga1hYzAqSbS235vhjpVp82uIOavngovmoJZ1zVZrYw68ISA=s0"
+                alt="Pessoa trabalhando em casa com notebook, caderno de anotações e café à luz natural"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x520/e2e8f0/0f766e?text=Trabalho+Digital+em+Casa';"
+                class="w-full h-64 sm:h-80 object-cover block"
+              />
+              <figcaption class="px-4 py-3 text-xs sm:text-sm text-slate-600 bg-white border-t border-slate-200">
+                Rotina organizada: transformar horas livres do dia em execução digital consistente.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) MODELO DE TRABALHO DIGITAL E PILARES DO TREINAMENTO NA KIWIFY -->
+    <section id="como-funciona" class="py-14 sm:py-18 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-700">
+            Modelo de Trabalho Digital
+          </p>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Por que este modelo funciona e quais são os pilares do treinamento na Kiwify
+          </h2>
+          <p class="text-base text-slate-600 leading-relaxed">
+            Depender de uma única fonte de renda aperta o orçamento quando surgem imprevistos. O mercado digital brasileiro consolidou caminhos práticos em que iniciantes geram comissões promovendo produtos digitais na Kiwify com processos claros, ferramentas gratuitas e foco em execução diária.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-brand-50 border-l-4 border-brand-700 p-5 sm:p-6">
+          <p class="text-sm sm:text-base text-brand-900 leading-relaxed">
+            <strong class="font-bold">Princípio Central do Método:</strong> Você não precisa de milhares de seguidores nem de exposição em vídeos para dar os primeiros passos. O resultado vem de escolher boas ofertas, estruturar canais confiáveis e conversar de forma objetiva com quem demonstra interesse.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between space-y-3">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-50 text-brand-800 font-bold text-sm border border-brand-200">
+                01
+              </span>
+              <h3 class="text-lg font-bold text-slate-900">Escolha Estratégica de Produtos</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Critérios objetivos para selecionar ofertas digitais na Kiwify com boa demanda, páginas de checkout claras e comissionamento atrativo.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between space-y-3">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-50 text-brand-800 font-bold text-sm border border-brand-200">
+                02
+              </span>
+              <h3 class="text-lg font-bold text-slate-900">Estruturação de Perfis e Canais</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Organização de biografia, apresentação e pontos de contato para transmitir clareza e credibilidade logo na primeira visita.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between space-y-3">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-50 text-brand-800 font-bold text-sm border border-brand-200">
+                03
+              </span>
+              <h3 class="text-lg font-bold text-slate-900">Conteúdo e Tráfego Orgânico</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Roteiros e formatos de divulgação orgânica para atrair cliques qualificados diariamente sem depender de verba com anúncios.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between space-y-3">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-50 text-brand-800 font-bold text-sm border border-brand-200">
+                04
+              </span>
+              <h3 class="text-lg font-bold text-slate-900">Atendimento e Fechamento</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Abordagens simples no WhatsApp e mensagens diretas para tirar dúvidas com transparência e conduzir até o link de pagamento.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) CARTÕES VISUAIS / ILUSTRATIVOS E PASSO A PASSO DE COMO INICIAR -->
+    <section id="passo-a-passo" class="py-14 sm:py-18 lg:py-20 bg-white border-y border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="max-w-3xl space-y-3">
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-700">
+            Passo a Passo Prático
+          </p>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Como iniciar do zero com estrutura simples e ferramentas acessíveis
+          </h2>
+          <p class="text-base text-slate-600 leading-relaxed">
+            Para aplicar tudo o que é ensinado, você só precisa de um smartphone ou computador conectado à internet e constância nos pequenos blocos diários de execução.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Cartão Visual 1 -->
+          <article class="rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden flex flex-col">
+            <img
+              src="https://lh3.googleusercontent.com/gg-dl/AHiVA1l-xHM9olcl3Rv0Ir51IkCl9H8MT6e9RrcFqqL2F3naLuyeDd9cJ77pZPj_uLj_jeFIaQj9STzWCxfkN6oQmRRkUF7cKjHtjZJpftxJssiKfl7hJdaNS6TOi0bf2j3r0LLf72GMm8kWuNdpPOYnvcpkx8GcfgckbXOPq7ebDAFur21s6w=s0"
+              alt="Smartphone, caderno de planejamento e caneta sobre mesa clara"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x380/e2e8f0/0f766e?text=Passo+1:+Planejamento';"
+              class="w-full h-48 object-cover block border-b border-slate-200"
+            />
+            <div class="p-6 space-y-2.5 flex-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Etapa 1 • Base e Ferramentas</span>
+              <h3 class="text-lg font-bold text-slate-900">Organize Seu Espaço e Roteiro</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Defina o horário fixo do seu dia — mesmo que seja 1 hora — e anote suas metas semanais, links oficiais e rotinas de publicação e resposta.
+              </p>
+            </div>
+          </article>
+
+          <!-- Cartão Visual 2 -->
+          <article class="rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden flex flex-col">
+            <img
+              src="https://lh3.googleusercontent.com/gg-dl/AHiVA1mIR0YtadkJMKwQLWlukOchsEKPlQ8IWWSA-8idrh01k8Wq0byVcPcYbFYCYm3mytwIn67DEzs5I3rEELNxLW7-lTKZA1JS2nGlI7cT9GoJuqziyWrX__-3WB6VnSfxRl3ga1hYzAqSbS235vhjpVp82uIOavngovmoJZ1zVZrYw68ISA=s0"
+              alt="Mesa com computador portátil, anotações e ambiente de trabalho remoto"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x380/e2e8f0/0f766e?text=Passo+2:+Divulgacao';"
+              class="w-full h-48 object-cover block border-b border-slate-200"
+            />
+            <div class="p-6 space-y-2.5 flex-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Etapa 2 • Atração e Conteúdo</span>
+              <h3 class="text-lg font-bold text-slate-900">Publique com Consistência</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Aplique os modelos de divulgação para chamar atenção de pessoas que buscam renda extra e direcione os interessados para um canal de conversa.
+              </p>
+            </div>
+          </article>
+
+          <!-- Cartão Visual 3 -->
+          <article class="rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden flex flex-col">
+            <div class="h-48 bg-brand-900 text-white p-6 flex flex-col justify-between border-b border-slate-200">
+              <span class="inline-block w-fit rounded-md bg-brand-800 border border-brand-700 px-2.5 py-1 text-xs font-semibold text-brand-100">
+                Ciclo Contínuo
+              </span>
+              <div>
+                <p class="text-2xl font-extrabold tracking-tight">Aprender → Aplicar → Ajustar</p>
+                <p class="text-xs text-brand-100 mt-1">Evolução semana após semana na Kiwify</p>
+              </div>
+            </div>
+            <div class="p-6 space-y-2.5 flex-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Etapa 3 • Conversão e Escala</span>
+              <h3 class="text-lg font-bold text-slate-900">Atenda, Envie o Link e Repita</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Responda dúvidas com clareza, envie o link oficial da oferta e observe o que gera mais engajamento para multiplicar o que já funciona.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Trilha dos Módulos em formato limpo e legível -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 space-y-5">
+          <h3 class="text-xl font-bold text-slate-900">O que você encontra na trilha de aprendizado</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="bg-white rounded-xl border border-slate-200 p-4">
+              <p class="text-xs font-bold text-brand-700 uppercase">Módulo 01 • Primeiros Passos</p>
+              <p class="text-sm text-slate-700 mt-1">Configuração da conta, organização inicial e preparação para operar com clareza.</p>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 p-4">
+              <p class="text-xs font-bold text-brand-700 uppercase">Módulo 02 • Vitrine e Ofertas</p>
+              <p class="text-sm text-slate-700 mt-1">Como avaliar produtos, propostas de valor e alinhamento com o seu público.</p>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 p-4">
+              <p class="text-xs font-bold text-brand-700 uppercase">Módulo 03 • Tráfego Orgânico</p>
+              <p class="text-sm text-slate-700 mt-1">Estratégias de alcance orgânico sem depender de investimento em anúncios.</p>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 p-4">
+              <p class="text-xs font-bold text-brand-700 uppercase">Módulo 04 • Conversão Direta</p>
+              <p class="text-sm text-slate-700 mt-1">Como conduzir conversas com naturalidade e responder objeções comuns.</p>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 p-4 md:col-span-2 lg:col-span-2">
+              <p class="text-xs font-bold text-brand-700 uppercase">Módulo 05 • Rotina e Consistência</p>
+              <p class="text-sm text-slate-700 mt-1">Organização semanal, revisão de resultados simples e constância para transformar ações pontuais em renda extra recorrente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) CRONOGRAMA PRÁTICO DE 7 DIAS -->
+    <section id="cronograma-7-dias" class="py-14 sm:py-18 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-700">
+            Plano de Execução
+          </p>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Cronograma prático para os seus primeiros 7 dias
+          </h2>
+          <p class="text-base text-slate-600 leading-relaxed">
+            Siga esta sequência organizada logo após acessar o treinamento na Kiwify para sair do planejamento e colocar sua estrutura no ar na primeira semana.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2 shadow-xs">
+            <span class="inline-block rounded-md bg-brand-50 text-brand-800 border border-brand-200 px-2.5 py-0.5 text-xs font-bold">
+              Dia 1
+            </span>
+            <h3 class="text-base font-bold text-slate-900">Configuração Completa</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Assista às aulas iniciais, organize seus dados de acesso e deixe seu ambiente pronto para começar.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2 shadow-xs">
+            <span class="inline-block rounded-md bg-brand-50 text-brand-800 border border-brand-200 px-2.5 py-0.5 text-xs font-bold">
+              Dia 2
+            </span>
+            <h3 class="text-base font-bold text-slate-900">Escolha da Oferta</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Defina o foco principal e tenha seu link oficial organizado para evitar dispersão logo no início.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2 shadow-xs">
+            <span class="inline-block rounded-md bg-brand-50 text-brand-800 border 
